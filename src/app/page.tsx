@@ -58,7 +58,7 @@ export default function LandingPage() {
           imageSrc="http://img.b2bpic.net/free-photo/teamworking-colleagues-looking-holograms-data-center-working-together_482257-122184.jpg"
           imageAlt="Geosoft Cloud Dashboard"
           mediaAnimation="slide-up"
-          background={{ variant: "circleGradient" }}
+          background={{ variant: "plain" }}
           imagePosition="right"
           fixedMediaHeight={true}
         />
